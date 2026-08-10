@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6dfe0">
+  <title>Mis XV Años · Ariana Fernanda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="preloader" class="preloader"><div class="preloader-a">A</div></div>
+
+<!-- PORTADA -->
+<section class="opening" id="opening">
+  <div class="opening-bg"></div><div class="opening-vignette"></div><div class="opening-light"></div>
+  <div class="floating-card" id="envelope">
+    <img class="card-ornament corner tl" src="recursos/portada/corner.png" alt="">
+    <img class="card-ornament corner tr" src="recursos/portada/corner.png" alt="">
+    <img class="card-ornament corner bl" src="recursos/portada/corner.png" alt="">
+    <img class="card-ornament corner br" src="recursos/portada/corner.png" alt="">
+    <div class="card-content">
+      <img class="opening-crown-img" src="recursos/nuevos/corona-dorada.png" alt="Corona">
+      <div class="opening-monogram">A</div>
+      <p class="opening-kicker">MIS XV AÑOS</p>
+      <h1>ARIANA</h1>
+      <div class="opening-name">FERNANDA VALDEZ YSUIZA</div>
+      <img class="opening-divider" src="recursos/portada/divider.png" alt="">
+      <div class="opening-date">25 · SEPTIEMBRE · 2026</div>
+    </div>
+  </div>
+  <button class="enter" id="enterBtn" aria-label="Toca el sello para abrir la invitación"><img src="recursos/iconos/sello-entrar.webp" alt="Entrar"></button>
+  <p class="tap">TOCA EL SELLO PARA ABRIR LA INVITACIÓN</p>
+</section>
+
+
+<!-- MÚSICA DE LA INVITACIÓN -->
+<audio id="bgMusic" preload="auto" loop>
+  <source src="recursos/musica.mp3" type="audio/mpeg">
+</audio>
+<button class="music-toggle" id="musicToggle" type="button"
+        aria-label="Pausar música" aria-pressed="true" title="Pausar música">
+  <span class="music-icon" aria-hidden="true">♫</span>
+  <span class="music-label">Música</span>
+</button>
+
+<div id="invitation" class="invitation storybook-page">
+  <div class="storybook-atmosphere" aria-hidden="true"></div>
+  <!-- HERO -->
+  <section class="hero hero-editorial" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-left-glow"></div>
+
+    <img class="hero-corner hero-corner-tl" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="hero-corner hero-corner-br" src="recursos/nuevos/esquina-floral.png" alt="">
+
+    <div class="hero-butterflies" aria-hidden="true">
+      <img src="recursos/nuevos/mariposa-dorada.png" alt="">
+      <img src="recursos/nuevos/mariposa-dorada.png" alt="">
+      <img src="recursos/nuevos/mariposas-grupo.png" alt="">
+    </div>
+
+    <div class="hero-copy">
+      <div class="hero-monogram-wrap">
+        <img class="hero-monogram" src="recursos/nuevos/monograma-ariana-oficial.png" alt="Monograma oficial de Ariana">
+      </div>
+      <p class="mini-title light">MIS XV AÑOS</p>
+      <h2>ARIANA</h2>
+      <p class="hero-surname">FERNANDA VALDEZ YSUIZA</p>
+      <img class="hero-divider" src="recursos/nuevos/divider-floral.png" alt="">
+      <p class="hero-phrase">Un sueño, una ilusión,<br>una noche para recordar toda la vida.</p>
+
+      <div class="hero-count-card" aria-label="Cuenta regresiva">
+        <p class="hero-count-title">FALTAN PARA MI GRAN DÍA</p>
+        <div class="hero-countdown" id="heroCountdown">
+          <div><strong id="daysHero">00</strong><span>DÍAS</span></div>
+          <div><strong id="hoursHero">00</strong><span>HORAS</span></div>
+          <div><strong id="minutesHero">00</strong><span>MINUTOS</span></div>
+          <div><strong id="secondsHero">00</strong><span>SEGUNDOS</span></div>
+        </div>
+        <small>25 DE SEPTIEMBRE DE 2026 · 7:30 PM</small>
+      </div>
+    </div>
+
+    <div class="hero-ariana-wrap">
+      <img class="hero-ariana" src="recursos/ariana/ariana.png" alt="Ariana">
+    </div>
+
+    <div class="hero-scroll"><span>DESLIZA PARA CONTINUAR</span><b>⌄</b></div>
+  </section>
+
+  <!-- PADRES Y PADRINOS — SECCIÓN 03 REDISEÑADA -->
+  <section id="familia" class="section soft family-section section-with-story-bg">
+    <img class="family-rama" src="recursos/familia/rama-floral.png" alt="">
+    <img class="family-butterflies" src="recursos/familia/mariposas-grupo.png" alt="">
+    <img class="family-butterfly" src="recursos/familia/mariposa-dorada.png" alt="">
+
+    <div class="family-inner">
+      <div class="family-card">
+        <img class="family-monogram" src="recursos/nuevos/monograma-ariana-oficial.png" alt="Monograma oficial de Ariana">
+        <div class="family-script">Con amor</div>
+        <h2 class="family-title">PADRES Y PADRINOS</h2>
+        <img class="family-orn" src="recursos/familia/divider-floral.png" alt="">
+        <p class="family-intro">Con la bendición de Dios y el amor de nuestras familias, compartimos contigo esta noche tan especial.</p>
+
+        <div class="family-grid">
+          <article class="family-person">
+            <span class="family-label">MIS PADRES</span>
+            <div class="family-name">Fernando Valdez Cubas</div>
+            <div class="family-name">Maritza Ysuiza Huaymana</div>
+            <img class="family-role-orn" src="recursos/familia/divider-fino.png" alt="">
+          </article>
+          <div class="family-divider" aria-hidden="true">
+            <img src="recursos/familia/divider-fino.png" alt="">
+          </div>
+          <article class="family-person">
+            <span class="family-label">MIS PADRINOS</span>
+            <div class="family-name">Jorge Junior Weill Flores</div>
+            <div class="family-name">Claudia Patricia Pinedo Soplin</div>
+            <img class="family-role-orn" src="recursos/familia/divider-fino.png" alt="">
+          </article>
+        </div>
+
+        <img class="family-flower" src="recursos/familia/rama-floral.png" alt="Arreglo floral">
+        <div class="family-note">Gracias por acompañarme en este capítulo de mi vida</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="story section">
+    <div class="story-bg"></div><div class="story-shade"></div>
+    <img class="story-corner story-ctl" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="story-corner story-cbr" src="recursos/nuevos/esquina-floral.png" alt="">
+    <div class="story-inner">
+      <div class="story-copy">
+        <p class="eyebrow">MI HISTORIA</p>
+        <h2>Una nueva etapa comienza</h2>
+        <img class="story-divider" src="recursos/nuevos/divider-floral.png" alt="">
+        <p>Hoy celebro una etapa que marca el comienzo de nuevos sueños, nuevas aventuras y recuerdos que guardaré para siempre. Me hace muy feliz poder compartir esta noche tan especial con las personas que quiero.</p>
+        <p class="signature">Con cariño,<br><strong>Ariana</strong></p>
+      </div>
+      <div class="story-frame"><img src="recursos/ariana/ariana-marco.png" alt="Ariana en marco dorado"></div>
+    </div>
+  </section>
+
+  <!-- MAPA / UBICACIÓN -->
+  <section class="map-section section section-with-story-bg">
+    <img class="section-corner sc-tl" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="section-corner sc-br" src="recursos/nuevos/esquina-floral.png" alt="">
+    <div class="map-card">
+      <img class="map-crown" src="recursos/nuevos/corona-dorada.png" alt="">
+      <p class="eyebrow">EL GRAN DÍA</p>
+      <h2>¿Dónde será la celebración?</h2>
+      <img class="wide-ornament" src="recursos/nuevos/divider-floral.png" alt="">
+      <div class="map-details">
+        <div><span>25 DE SEPTIEMBRE · 2026</span><strong>7:30 PM</strong></div>
+        <div><span>SALÓN DE RECEPCIONES</span><strong>Babilonia</strong></div>
+        <div><span>DIRECCIÓN</span><strong>Av. Tomás Valle Mz. O Lote 22 N.º 3429, Urb. Jorge Chávez – Callao</strong></div>
+      </div>
+      <a class="gold-button" href="https://maps.app.goo.gl/dNswTUAcpDt18LQg6" target="_blank" rel="noopener">VER UBICACIÓN EN GOOGLE MAPS</a>
+    </div>
+  </section>
+
+  <!-- DRESS CODE — SECCIÓN 0 REDISEÑADA -->
+  <section class="dress dress-premium section rose section-with-story-bg" id="dress-code">
+    <img class="dress-corner dress-corner-tl" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="dress-corner dress-corner-br" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="dress-butterfly dress-butterfly-1" src="recursos/nuevos/mariposa-dorada.png" alt="">
+    <img class="dress-butterfly dress-butterfly-2" src="recursos/nuevos/mariposas-grupo.png" alt="">
+
+    <div class="dress-shell">
+      <div class="dress-card">
+        <div class="dress-copy">
+          <span class="dress-number">XV · 2026</span>
+          <h3>Dress Code</h3>
+          <p class="dress-formal">Sport elegante</p>
+          <div class="dress-line"></div>
+          <p>Una celebración de cuento merece una noche llena de elegancia. Elige un look con el que te sientas especial y listo para compartir conmigo este gran día.</p>
+          <div class="dress-tags">
+            <span>Sport</span>
+            <span>Elegante</span>
+          </div>
+        </div>
+
+        <div class="dress-visual">
+          <div class="dress-visual-glow"></div>
+          <img class="dress-img" src="recursos/dress-code/codigo-vestimenta.png" alt="Inspiración de vestimenta formal para damas y caballeros">
+          <div class="dress-caption">
+            <span>UNA NOCHE PARA RECORDAR</span>
+            <strong>Ariana · Mis XV Años</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="dress-footer">
+        <img src="recursos/familia/divider-fino.png" alt="">
+        <span>Gracias por ser parte de esta noche tan especial</span>
+        <img src="recursos/familia/divider-fino.png" alt="">
+      </div>
+    </div>
+  <p class="dress-code-note">El rosa está reservado para Ariana, la quinceañera. Te invitamos a elegir tu atuendo favorito dentro del código de vestimenta sport elegante y acompañarnos con mucho estilo en esta noche tan especial.</p></section>
+
+  <!-- GALERÍA -->
+  <section class="gallery section section-with-story-bg">
+    <img class="gallery-flower" src="recursos/nuevos/rama-floral.png" alt="">
+    <div class="gallery-camera">📷</div>
+    <p class="eyebrow">RECUERDOS</p>
+    <h2>Galería</h2>
+    <img class="wide-ornament" src="recursos/nuevos/divider-floral.png" alt="">
+    <p>Quiero guardar cada momento de esta noche. Comparte tus fotografías para que podamos recordar juntos este día tan especial.</p>
+    <div class="photo-placeholder"><img src="recursos/nuevos/mariposa-dorada.png" alt=""><span>Comparte tus recuerdos</span></div>
+    <a class="gold-button" href="https://drive.google.com/drive/folders/12MvmKkfKMOnBPMmrD54iuy-7brfiGJap?usp=drive_link" target="_blank" rel="noopener">SUBIR MIS FOTOS</a>
+  </section>
+
+  <!-- REGALOS -->
+  <section class="gifts section rose section-with-story-bg">
+    <img class="section-corner sc-tl" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="section-corner sc-br" src="recursos/nuevos/esquina-floral.png" alt="">
+    <img class="gift-butterfly gift-b1" src="recursos/nuevos/mariposas-grupo.png" alt="">
+    <div class="gift-card">
+      <img class="gift-crown" src="recursos/nuevos/corona-dorada.png" alt="">
+      <p class="eyebrow">CON CARIÑO</p>
+      <h2>Tu presencia es mi mejor regalo</h2>
+      <img class="wide-ornament" src="recursos/nuevos/divider-floral.png" alt="">
+      <p>Si deseas obsequiarme algo, te lo agradezco de corazón. Pero lo más importante para mí es contar con tu presencia y compartir juntos esta noche tan especial.</p>
+      <strong>Gracias por acompañarme en este momento tan importante.</strong>
+    </div>
+  </section>
+
+  <!-- CONFIRMACIÓN -->
+  <section class="confirm section section-with-story-bg">
+    <div class="confirm-card">
+      <img class="confirm-monogram" src="recursos/nuevos/monograma-ariana-oficial.png" alt="Monograma oficial de Ariana">
+      <p class="eyebrow">SERÁ UN HONOR CONTAR CONTIGO</p>
+      <h2>Confirma tu asistencia</h2>
+      <img class="wide-ornament" src="recursos/nuevos/divider-fino.png" alt="">
+      <p>Por favor confirma tu asistencia hasta el <strong>5 de septiembre</strong>.</p>
+      <a class="whatsapp-button" href="https://wa.me/51980675043?text=Hola%2C%20quiero%20confirmar%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Ariana%20Fernanda%20Valdez%20Ysuiza." target="_blank" rel="noopener">CONFIRMAR POR WHATSAPP</a>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <footer class="final section-with-story-bg">
+    <img class="final-flowers" src="recursos/nuevos/rama-floral.png" alt="">
+    <img class="final-butterflies" src="recursos/nuevos/mariposas-grupo.png" alt="">
+    <div class="final-monogram"><img src="recursos/nuevos/monograma-ariana-oficial.png" alt="Monograma oficial de Ariana"></div>
+    <p>Gracias por ser parte de este momento tan especial.</p>
+    <h2>Con cariño, Ariana</h2>
+    <div class="footer-date">25 · 09 · 2026</div>
+  </footer>
+</div>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+(function(){
+ const target=new Date('2026-09-25T19:30:00-05:00').getTime();
+ function tickHero(){
+  const diff=Math.max(0,target-Date.now());
+  const d=Math.floor(diff/86400000);
+  const h=Math.floor(diff/3600000)%24;
+  const m=Math.floor(diff/60000)%60;
+  const s=Math.floor(diff/1000)%60;
+  const vals={daysHero:d,hoursHero:h,minutesHero:m,secondsHero:s};
+  Object.keys(vals).forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=String(vals[id]).padStart(2,'0')});
+ }
+ tickHero();setInterval(tickHero,1000);
+})();
+</script>
+</body>
+</html>
